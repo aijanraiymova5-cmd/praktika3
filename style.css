@@ -1,0 +1,41 @@
+.content{
+    width: 400px;
+    margin: 100px auto;
+    padding: 20px;
+    box-shadow: 0 4px 10px black;
+    border-radius: 12px;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: blue;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+    border: none;
+}
+
+.counter{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#count{
+    font-size: 26px;
+    font-weight: 900;
+}
+
+.container{
+    width: 600px;
+    height: 600px;
+    border: 2px solid red;
+    position: relative;
+}
+.box{
+    width: 80px;
+    height: 80px;
+    background-color: blue;
+    position: absolute;
+}
+
